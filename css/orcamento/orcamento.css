@@ -35,14 +35,33 @@
     border-radius: 5px 0 0 5px;
     /* display: grid; */
     gap: 1.125rem;
-} 
-
-.orcamento-produto {
-    border-radius: 5px 0 0 5px;
     background: var(--cor-12);
-}
+} 
 
 .orcamento-dados {
     border-radius: 0 5px 5px 0;
     background: var(--cor-0);
 }
+
+.orcamento-produto label {
+    background: #ccc;
+    padding: 1.125rem;
+    display: inline-block;
+}
+
+.orcamento-conteudo {
+    padding: 1.125rem;
+    background: #222;
+    margin: 20px 0;
+    display: none;
+}
+
+/* Via CSS quando eu escolher Bikcraft ou Seguro ele vai exibir o conteúdo correspondente; | quando uso o ~ ele vai tentar procurar o 1º elemento após o id=bikcraft q/ tenha o id=orcamento-bikcraft achou daí ele seleciona esse elemento, e o mesmo com o id=seguro p/ achar o id=orcamento-seguro; LEMBRANDO Q/ TODOS DEVEM ESTAR NO MESMO NÍVEL, ñ podem estar dentro de divs separadas;*/
+#bikcraft:checked ~ #orcamento-bikcraft,
+#seguro:checked ~ #orcamento-seguro {
+    display: block;
+}
+
+
+
+
