@@ -121,7 +121,7 @@ Agora a baixo irei posicionar usando grid p/ aprender mais opções*/
 }
 
 @media (max-width: 800px) {
-    /* retiro tudo er deixo apenas a cor q desejo*/
+    /* retiro tudo e deixo apenas a cor q desejo*/
     .bicicletas-bg {
      background: var(--cor-11);
     }

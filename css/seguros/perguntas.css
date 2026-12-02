@@ -17,7 +17,7 @@
 }
 
 .perguntas dt {
-    display: grid;/*No luigar de usar position: absolute; e position: relative; vou usar o grid*/
+    display: grid;/*No lugar de usar position: absolute; e position: relative; vou usar o grid*/
     grid-template-columns: auto 1fr auto;
     align-items: center;
     gap: 8px;
