@@ -15,6 +15,7 @@
 .depoimento-conteudo{
     padding: 2.5rem 2.5rem 5rem 5rem;
     align-self: end;/*qro o depoimento sempre alinhado abaixo e como ele é um item de grid posso usar o  align-self: end;*/
+    background: url("../../img/dec/bottom-right-p.svg") no-repeat bottom 40px right 40px;/*qro q/ a imagem fique no canto inferior direito, mas ñ encostada, daí coloco bottom 40px right 40px; */
 }
 
 .depoimento-conteudo p{
@@ -53,6 +54,12 @@
     content: "”";
 }
 
+/* Só qro aplicar no mínimo ou acima de 1200px então uso o min-width*/
+@media (min-width: 1200px) {
+    .depoimento img {
+        max-height: 520px; /* Controla a altura sem espremer a largura e trava a img de crescer; */
+    }
+}
 @media (max-width: 800px){
     .depoimento{
         grid-template-columns: 1fr;

@@ -1,5 +1,6 @@
 .introducao-bg{
-    background-color: var(--cor-12);
+    /* Posso add multiplos backgroud, ou se for uma img posso add por cima da cor; ex.: abaixo; */
+    background: var(--cor-12) url("../../img/dec/bottom-left.svg") no-repeat bottom 160px left 20px; /* Perceba q/ a sombra está por cima dele, então coloco a 160px do bottom, pq é-120 da margem + 40px de distância, somando dão 160,  */
     box-shadow: inset 0 -7.5rem var(--cor-0); /*colocando essa sombra na parte inferior do meu bg p/ a img ficar com efeito de vazado, e colocando a cor branco | depois de colocar isso desconfigurou o botão e o texto então devo ir na .introducao-conteudo e corrigir o padding-bottom somando o que tem lá com o que foi colocado de box-shadow aqui;*/
 }
 
