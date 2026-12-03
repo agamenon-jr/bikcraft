@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
   <title>Orçamento | Bikcraft</title>
   <meta name="description" content="Orçamento.">
 
+  <link rel="preload" href="./css/style.css" as="style">
   <link rel="stylesheet" href="./css/style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,186 +18,186 @@
 </head>
 
 <body id="orcamento">
-    
-<header class="header-bg"><!-- quando tenho um bg é pq tem um background de ponta a ponta -->
+
+  <header class="header-bg"><!-- quando tenho um bg é pq tem um background de ponta a ponta -->
     <div class="header container"> <!-- <div> vai segurar o container, se te, ui,  container sempre vai precisar de uma div para colocar o um background de ponta a ponta;-->
-        <!-- "./" leva p/ a home da página -->
-        <a href="./">
-            <img src="./img/bikcraft.svg" alt=" Bikcraft">
-        </a>
+      <!-- "./" leva p/ a home da página -->
+      <a href="./">
+        <img src="./img/bikcraft.svg" alt=" Bikcraft">
+      </a>
 
-        <nav aria-label="principal">
-            <ul class="header-menu font-1-m cor-0">
-                <li><a href="./bicicletas.html">Bicicletas</a></li>
-                <li><a href="./seguros.html">Seguros</a></li>
-                <li><a href="./contato.html">Contato</a></li>
-            </ul>
-        </nav>
+      <nav aria-label="principal">
+        <ul class="header-menu font-1-m cor-0">
+          <li><a href="./bicicletas.html">Bicicletas</a></li>
+          <li><a href="./seguros.html">Seguros</a></li>
+          <li><a href="./contato.html">Contato</a></li>
+        </ul>
+      </nav>
     </div>
-</header>
+  </header>
 
-<main>
+  <main>
     <div class="titulo-bg">
-        <div class="titulo container">
-            <p class="font-2-l-b cor-5">Cotações no seu email</p>
-            <h1 class="font-1-xxl cor-0">Solicita um orçamento<span class="cor-p1">.</span></h1>
-        </div>
+      <div class="titulo container">
+        <p class="font-2-l-b cor-5">Cotações no seu email</p>
+        <h1 class="font-1-xxl cor-0">Solicita um orçamento<span class="cor-p1">.</span></h1>
+      </div>
     </div>
-    
+
     <!-- No orçamento ele é inteiramento um FORM, então vou envolve-ló em um FORM; -->
-     <form class="orcamento container" action="./">
-        <div class="orcamento-produto">
-          <h2 class="font-1-xs cor-5">Bikcraft ou Seguro?</h2>
+    <form class="orcamento container" action="./">
+      <div class="orcamento-produto">
+        <h2 class="font-1-xs cor-5">Bikcraft ou Seguro?</h2>
 
-          <!-- Lembrando q/ todo input tem um label relacionado a ele; -->
-           <!-- Lembrando q, no RADIO BUTTON o NAME deve ser o mesmo de um tipo q/ eu só posso selecionar um dos elementos, neste caso escolherei entre SEGURO/BIKCRAFT; -->
-          <input type="radio" name="tipo" value="bikcraft" id="bikcraft">
-          <label for="bikcraft">Bikcraft</label>
+        <!-- Lembrando q/ todo input tem um label relacionado a ele; -->
+        <!-- Lembrando q, no RADIO BUTTON o NAME deve ser o mesmo de um tipo q/ eu só posso selecionar um dos elementos, neste caso escolherei entre SEGURO/BIKCRAFT; -->
+        <input type="radio" name="tipo" value="bikcraft" id="bikcraft">
+        <label for="bikcraft">Bikcraft</label>
 
-          <input type="radio" name="tipo" value="seguro" id="seguro">
-          <label for="seguro">Seguro</label>
+        <input type="radio" name="tipo" value="seguro" id="seguro">
+        <label for="seguro">Seguro</label>
 
-          <div class="orcamento-conteudo" id="orcamento-bikcraft">
-            <h2 class="font-1-xs cor-5">Escolha a sua</h2>
+        <div class="orcamento-conteudo" id="orcamento-bikcraft">
+          <h2 class="font-1-xs cor-5">Escolha a sua</h2>
 
-            <input type="radio" name="produto" value="nimbus" id="nimbus">
-            <label for="nimbus">Nimbus Stark <span>R$ 4999</span></label>
-            <div class="orcamento-detalhes">
-              <ul class="font-1-xs cor-8">
-                <li><img src="./img/icones/eletrica.svg" alt=""> Motor Elétrico</li>
-                <li><img src="./img/icones/carbono.svg" alt=""> Fibra de Carbono</li>
-                <li><img src="./img/icones/velocidade.svg" alt=""> 50 km/h</li>
-                <li><img src="./img/icones/rastreador.svg" alt=""> Rastreador</li>
-              </ul>
-              <img src="./img/bicicletas/nimbus.jpg" alt="Bicicleta preta">
-            </div>
-
-            <input type="radio" name="produto" value="magic" id="magic">
-            <label for="magic">Magic Night <span>R$ 2499</span></label>
-            <div class="orcamento-detalhes">
-              <ul class="font-1-xs cor-8">
-                <li><img src="./img/icones/eletrica.svg" alt=""> Motor Elétrico</li>
-                <li><img src="./img/icones/carbono.svg" alt=""> Fibra de Carbono</li>
-                <li><img src="./img/icones/velocidade.svg" alt=""> 45 km/h</li>
-                <li><img src="./img/icones/rastreador.svg" alt=""> Rastreador</li>
-              </ul>
-              <img src="./img/bicicletas/magic.jpg" alt="Bicicleta preta">
-            </div>
-
-            <input type="radio" name="produto" value="nebula" id="nebula">
-            <label for="nebula">Nebula Cosmic <span>R$ 3999</span></label>
-            <div class="orcamento-detalhes">
-              <ul class="font-1-xs cor-8">
-                <li><img src="./img/icones/eletrica.svg" alt=""> Motor Elétrico</li>
-                <li><img src="./img/icones/carbono.svg" alt=""> Fibra de Carbono</li>
-                <li><img src="./img/icones/velocidade.svg" alt=""> 40 km/h</li>
-                <li><img src="./img/icones/rastreador.svg" alt=""> Rastreador</li>
-              </ul>
-              <img src="./img/bicicletas/nebula.jpg" alt="Bicicleta branca">
-            </div>
+          <input type="radio" name="produto" value="nimbus" id="nimbus">
+          <label for="nimbus">Nimbus Stark <span>R$ 4999</span></label>
+          <div class="orcamento-detalhes">
+            <ul class="font-1-xs cor-8">
+              <li><img src="./img/icones/eletrica.svg" alt=""> Motor Elétrico</li>
+              <li><img src="./img/icones/carbono.svg" alt=""> Fibra de Carbono</li>
+              <li><img src="./img/icones/velocidade.svg" alt=""> 50 km/h</li>
+              <li><img src="./img/icones/rastreador.svg" alt=""> Rastreador</li>
+            </ul>
+            <img src="./img/bicicletas/nimbus.jpg" alt="Bicicleta preta">
           </div>
 
-          <div class="orcamento-conteudo" id="orcamento-seguro">
-            <h2 class="font-1-xs cor-5">Escolha o plano</h2>
-            
-            <input type="radio" name="produto" value="prata" id="prata">
-            <label for="prata"> Prata <span>R$ 199</span></label>
-            
-            <input type="radio" name="produto" value="ouro" id="ouro">
-            <label for="ouro">Ouro <span>R$ 299</span></label>
+          <input type="radio" name="produto" value="magic" id="magic">
+          <label for="magic">Magic Night <span>R$ 2499</span></label>
+          <div class="orcamento-detalhes">
+            <ul class="font-1-xs cor-8">
+              <li><img src="./img/icones/eletrica.svg" alt=""> Motor Elétrico</li>
+              <li><img src="./img/icones/carbono.svg" alt=""> Fibra de Carbono</li>
+              <li><img src="./img/icones/velocidade.svg" alt=""> 45 km/h</li>
+              <li><img src="./img/icones/rastreador.svg" alt=""> Rastreador</li>
+            </ul>
+            <img src="./img/bicicletas/magic.jpg" alt="Bicicleta preta">
           </div>
 
+          <input type="radio" name="produto" value="nebula" id="nebula">
+          <label for="nebula">Nebula Cosmic <span>R$ 3999</span></label>
+          <div class="orcamento-detalhes">
+            <ul class="font-1-xs cor-8">
+              <li><img src="./img/icones/eletrica.svg" alt=""> Motor Elétrico</li>
+              <li><img src="./img/icones/carbono.svg" alt=""> Fibra de Carbono</li>
+              <li><img src="./img/icones/velocidade.svg" alt=""> 40 km/h</li>
+              <li><img src="./img/icones/rastreador.svg" alt=""> Rastreador</li>
+            </ul>
+            <img src="./img/bicicletas/nebula.jpg" alt="Bicicleta branca">
+          </div>
         </div>
 
-        <div class="orcamento-dados form">
-          <h2 class="font-1-xs cor-9 col-2">Dados Pessoais</h2>
-           <div>
-            <!-- for -> diz p/ qual item essa label é; -->
-            <label for="nome">Nome</label>
-            <input type="text" id="nome" name="nome">
-          </div>
-          <div>
-            <label for="nome">Sobrenome</label>
-            <input type="text" id="nome" name="nome">
-          </div>
-          <div class="col-2">
-            <label for="cpf">CPF</label>
-            <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00">
-          </div>
-          <div class="col-2">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email">
-          </div>
-          <h2 class="font-1-xs cor-9 col-2">entrega</h2>
-           <div>
-            <label for="cep">CEP</label>
-            <input type="text" id="cep" name="cep">
-          </div>
-          <div>
-            <label for="numero">Número</label>
-            <input type="text" id="numero" name="numero">
-          </div>
-          <div>
-            <label for="logradouro">Logradouro</label>
-            <input type="text" id="logradouro" name="logradouro">
-          </div>
-          <div>
-            <label for="bairro">Bairro</label>
-            <input type="text" id="bairro" name="bairro">
-          </div>
-          <div>
-            <label for="cidade">Cidade</label>
-            <input type="text" id="cidade" name="cidade">
-          </div>
-            <div class="estado">
-            <label for="estado">Estado</label>
-            <select id="estado" name="estado">
-              <option value="" disabled selected></option>
-              <option value="AC">AC</option>
-              <option value="AL">AL</option>
-              <option value="AP">AP</option>
-              <option value="AM">AM</option>
-              <option value="BA">BA</option>
-              <option value="CE">CE</option>
-              <option value="DF">DF</option>
-              <option value="ES">ES</option>
-              <option value="GO">GO</option>
-              <option value="MA">MA</option>
-              <option value="MT">MT</option>
-              <option value="MS">MS</option>
-              <option value="MG">MG</option>
-              <option value="PA">PA</option>
-              <option value="PB">PB</option>
-              <option value="PR">PR</option>
-              <option value="PE">PE</option>
-              <option value="PI">PI</option>
-              <option value="RJ">RJ</option>
-              <option value="RN">RN</option>
-              <option value="RS">RS</option>
-              <option value="RO">RO</option>
-              <option value="RR">RR</option>
-              <option value="SC">SC</option>
-              <option value="SP">SP</option>
-              <option value="SE">SE</option>
-              <option value="TO">TO</option>
-            </select>
-          </div>
-          <div class="termo-condicoes col-2">
-            <input type="checkbox" id="termos" name="termos" required>
-            <label for="termos">Li e aceito os <span>termos e condições.</span></label>
-          </div>
+        <div class="orcamento-conteudo" id="orcamento-seguro">
+          <h2 class="font-1-xs cor-5">Escolha o plano</h2>
 
-          <button class="botao col-2">Solicitar Orçamento</button>
+          <input type="radio" name="produto" value="prata" id="prata">
+          <label for="prata"> Prata <span>R$ 199</span></label>
+
+          <input type="radio" name="produto" value="ouro" id="ouro">
+          <label for="ouro">Ouro <span>R$ 299</span></label>
         </div>
-     </form>
-</main>
+
+      </div>
+
+      <div class="orcamento-dados form">
+        <h2 class="font-1-xs cor-9 col-2">Dados Pessoais</h2>
+        <div>
+          <!-- for -> diz p/ qual item essa label é; -->
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome">
+        </div>
+        <div>
+          <label for="nome">Sobrenome</label>
+          <input type="text" id="nome" name="nome">
+        </div>
+        <div class="col-2">
+          <label for="cpf">CPF</label>
+          <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00">
+        </div>
+        <div class="col-2">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email">
+        </div>
+        <h2 class="font-1-xs cor-9 col-2">entrega</h2>
+        <div>
+          <label for="cep">CEP</label>
+          <input type="text" id="cep" name="cep">
+        </div>
+        <div>
+          <label for="numero">Número</label>
+          <input type="text" id="numero" name="numero">
+        </div>
+        <div>
+          <label for="logradouro">Logradouro</label>
+          <input type="text" id="logradouro" name="logradouro">
+        </div>
+        <div>
+          <label for="bairro">Bairro</label>
+          <input type="text" id="bairro" name="bairro">
+        </div>
+        <div>
+          <label for="cidade">Cidade</label>
+          <input type="text" id="cidade" name="cidade">
+        </div>
+        <div class="estado">
+          <label for="estado">Estado</label>
+          <select id="estado" name="estado">
+            <option value="" disabled selected></option>
+            <option value="AC">AC</option>
+            <option value="AL">AL</option>
+            <option value="AP">AP</option>
+            <option value="AM">AM</option>
+            <option value="BA">BA</option>
+            <option value="CE">CE</option>
+            <option value="DF">DF</option>
+            <option value="ES">ES</option>
+            <option value="GO">GO</option>
+            <option value="MA">MA</option>
+            <option value="MT">MT</option>
+            <option value="MS">MS</option>
+            <option value="MG">MG</option>
+            <option value="PA">PA</option>
+            <option value="PB">PB</option>
+            <option value="PR">PR</option>
+            <option value="PE">PE</option>
+            <option value="PI">PI</option>
+            <option value="RJ">RJ</option>
+            <option value="RN">RN</option>
+            <option value="RS">RS</option>
+            <option value="RO">RO</option>
+            <option value="RR">RR</option>
+            <option value="SC">SC</option>
+            <option value="SP">SP</option>
+            <option value="SE">SE</option>
+            <option value="TO">TO</option>
+          </select>
+        </div>
+        <div class="termo-condicoes col-2">
+          <input type="checkbox" id="termos" name="termos" required>
+          <label for="termos">Li e aceito os <span>termos e condições.</span></label>
+        </div>
+
+        <button class="botao col-2">Solicitar Orçamento</button>
+      </div>
+    </form>
+  </main>
 
   <footer class="footer-bg">
     <div class="footer container">
       <img src="./img/bikcraft.svg" alt="Bikcraft">
       <div class="footer-contato">
 
-        <h3 class="font-2-l-b cor-0">Contato</h3>    
+        <h3 class="font-2-l-b cor-0">Contato</h3>
 
         <ul class="font-2-m cor-5">
           <!-- Desta forma se vc estiver no celular e clicar aqui ele vai automaticamente ir p/ o app de chamadas do telefone e realizar uma ligação p/ esse número, o mesmo para o e-mail; -->
@@ -203,7 +205,7 @@
           <li><a href="mailto:contato@bakcraft.com">contato@bakcraft.com</a></li>
           <li>Rua Ali Perto, 42 - Botafogo</li>
           <li>Rio de Janeiro - RJ</li>
-        </ul>  
+        </ul>
 
         <div class="footer-redes">
           <a href="./">
@@ -215,7 +217,7 @@
           <a href="./">
             <img src="./img/redes/youtube.svg" alt="Youtube">
           </a>
-        </div>   
+        </div>
       </div>
       <div class="footer-informacoes">
         <h3 class="font-2-l-b cor-0">Informações</h3>
@@ -232,5 +234,6 @@
       <p class="footer-copy font-2-m cor-6">Bakcraft © Alguns direitos reservados.</p>
     </div>
   </footer>
-  </body>
+</body>
+
 </html>

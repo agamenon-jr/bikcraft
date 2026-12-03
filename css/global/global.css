@@ -28,6 +28,7 @@ a{
 
 img{
     max-width: 100%;
+    height: auto;/*vai crescer de acordo com o taamanho da img*/
     display: block;
 }
 
